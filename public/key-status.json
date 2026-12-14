@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T15:45:07.194Z",
+  "updatedAt": "2026-12-14T06:12:53.020Z",
   "event": "kw-trend-updated",
   "mode": "rules+prior-v1",
   "priorChannels": 4141,
   "krFilter": {
-    "kept": 717,
-    "dropLang": 99,
+    "kept": 725,
+    "dropLang": 94,
     "dropGeo": 0,
     "langStrict": true,
     "langThr": 0.15,
